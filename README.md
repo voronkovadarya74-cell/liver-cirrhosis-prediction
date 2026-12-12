@@ -80,16 +80,14 @@
 
 ---
 
-## Зависимости и запуск
-
-Для воспроизведения расчетов необходим Python 3.10+ и следующие библиотеки:
-
-```bash
-pip install pandas numpy scipy scikit-learn statsmodels matplotlib seaborn phik optuna optuna-integration[sklearn]
-```
+## Запуск
 
 Запуск производится последовательным выполнением ячеек в Jupyter Notebook или Google Colab (данные автоматически подгружаются из репозитория по прямой ссылке).
 
-Ссылка на ноутбук: https://colab.research.google.com/drive/111yTO1iB9r0z3jBt2AdF_HLWiYdHtrPB?usp=sharing
+Ссылка на ноутбук: 
+https://colab.research.google.com/drive/111yTO1iB9r0z3jBt2AdF_HLWiYdHtrPB?usp=sharing
+
+Ссылка на презентацию: 
+https://docs.google.com/presentation/d/1RRPknmx-GjMnOLi5TD9qvK9bNT4UjwTAHjvQvFjppRI/edit?usp=sharing
 
 ---
