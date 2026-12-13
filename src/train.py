@@ -18,7 +18,7 @@ CLASSES = ["C", "D"]
 RANDOM_STATE = 42
 MODELS_DIR = Path("models")
 LOCAL_TRAIN_PATH = Path("data/raw/train.csv")
-DATA_URL = "https://githubusercontent.com"
+DATA_URL = "https://raw.githubusercontent.com/voronkovadarya74-cell/liver-cirrhosis-prediction/main/data/raw/train.csv"
 
 def get_data() -> tuple[pd.DataFrame, pd.Series]:
    data_source = LOCAL_TRAIN_PATH if LOCAL_TRAIN_PATH.exists() else DATA_URL
