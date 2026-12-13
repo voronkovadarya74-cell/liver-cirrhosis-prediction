@@ -1,0 +1,26 @@
+services:
+  api:
+    build: .
+    pull_policy: build
+    container_name: cirrhosis-api
+    command: uvicorn src.app:app --host 0.0.0.0 --port 8000 --reload
+    ports:
+      - "8000:8000"
+    volumes:
+      - ./src:/app/src
+    restart: unless-stopped
+
+  ui:
+    build: .
+    pull_policy: build
+    container_name: cirrhosis-ui
+    command: streamlit run src/ui.py --server.port 8501 --server.address 0.0.0.0
+    environment:
+      - API_URL=http://api:8000/predict
+    ports:
+      - "8501:8501"
+    volumes:
+      - ./src:/app/src
+    depends_on:
+      - api
+    restart: unless-stopped

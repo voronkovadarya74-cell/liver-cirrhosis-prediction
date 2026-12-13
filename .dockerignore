@@ -1,0 +1,16 @@
+.venv/
+venv/
+__pycache__/
+*.pyc
+.git/
+notebooks/
+Include/
+Lib/
+Scripts/
+etc/
+share/
+pyvenv.cfg
+.vscode/
+
+
+

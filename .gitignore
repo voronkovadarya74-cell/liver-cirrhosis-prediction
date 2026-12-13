@@ -1,45 +1,11 @@
-
-# Python
-__pycache__/
-*.py[cod]
-*.egg-info/
-
-# Virtual environments
+Lib/
+Scripts/
+.vscode/
+pyvenv.cfg
+etc/
+share/
 .venv/
 venv/
-env/
-
-# Environment variables and secrets
-.env
-.env.*
-
-# Jupyter
-.ipynb_checkpoints/
-.ipython/
-
-# IDE and editor
-.vscode/
-.idea/
-
-# OS
-.DS_Store
-Thumbs.db
-Desktop.ini
-
-# Logs and temporary files
-*.log
-*.tmp
-tempCodeRunnerFile.py
-
-# Python tools cache
-.pytest_cache/
-.mypy_cache/
-.ruff_cache/
-
-# Local data and model artifacts
-data/raw/
-data/processed/
-models/
-*.cbm
-*.pkl
-*.joblib
+__pycache__/
+*.pyc
+Include/

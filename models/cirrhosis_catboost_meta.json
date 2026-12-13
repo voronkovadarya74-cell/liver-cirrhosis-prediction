@@ -1,0 +1,26 @@
+{
+  "threshold": 0.19215962199392636,
+  "feature_params": {
+    "use_liver_failure": false,
+    "use_mayo_cont": true,
+    "use_mayo_flag": false,
+    "use_albi_cont": true,
+    "use_albi_grade": false,
+    "use_complications": true,
+    "use_ratios": false,
+    "drop_drug": false,
+    "drop_n_days": true
+  },
+  "classes": [
+    "C",
+    "D"
+  ],
+  "cat_cols": [
+    "Drug",
+    "Sex",
+    "Ascites",
+    "Hepatomegaly",
+    "Spiders",
+    "Edema"
+  ]
+}
