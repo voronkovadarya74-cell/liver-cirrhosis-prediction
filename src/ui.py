@@ -33,15 +33,15 @@ with st.form("patient_form"):
 
     with col3:
         st.subheader("Лабораторные анализы")
-        bilirubin = st.number_input("Билирубин (мг/дл)", min_value=0.0, value=2.4, step=0.1)
-        albumin = st.number_input("Альбумин (г/дл)", min_value=0.0, value=3.3, step=0.1)
-        prothrombin = st.number_input("Протромбиновое время (сек)", min_value=0.0, value=11.2, step=0.1)
+        bilirubin = st.number_input("Билирубин (мг/дл)", min_value=1.0, value=2.4, step=0.1)
+        albumin = st.number_input("Альбумин (г/дл)", min_value=1.0, value=3.3, step=0.1)
+        prothrombin = st.number_input("Протромбиновое время (сек)", min_value=1.0, value=11.2, step=0.1)
         copper = st.number_input("Медь в моче (мкг/сут)", min_value=0, value=95, step=5)
-        platelets = st.number_input("Тромбоциты (тыс./мкл)", min_value=0, value=210, step=10)
-        sgot = st.number_input("АСТ / SGOT (Ед/мл)", min_value=0.0, value=115.0, step=5.0)
-        alk_phos = st.number_input("Щелочная фосфатаза (Ед/л)", min_value=0.0, value=1200.0, step=50.0)
-        cholesterol = st.number_input("Холестерин (мг/дл)", min_value=0, value=280, step=10)
-        tryglicerides = st.number_input("Триглицериды (мг/дл)", min_value=0, value=110, step=10)
+        platelets = st.number_input("Тромбоциты (тыс./мкл)", min_value=1, value=210, step=10)
+        sgot = st.number_input("АСТ / SGOT (Ед/мл)", min_value=1.0, value=115.0, step=5.0)
+        alk_phos = st.number_input("Щелочная фосфатаза (Ед/л)", min_value=1.0, value=1200.0, step=50.0)
+        cholesterol = st.number_input("Холестерин (мг/дл)", min_value=1, value=280, step=10)
+        tryglicerides = st.number_input("Триглицериды (мг/дл)", min_value=1, value=110, step=10)
 
     submitted = st.form_submit_button("Рассчитать клинический риск", type="primary", use_container_width=True)
 
